@@ -1,0 +1,6 @@
+# Work log · 27 December 2026 UTC
+
+Checked [the 2004 review](https://arxiv.org/abs/nucl-th/0311050v4), especially the Gaussian convention, the empirical spin-zero fit and Section 5.5. Compared [the earlier counting rule](https://arxiv.org/abs/nucl-th/0112075v1), [single-channel calculations](https://arxiv.org/abs/nucl-th/0404042v2), [spectral-width work](https://arxiv.org/abs/nucl-th/0404022) and [the 2024 finite-space study](https://arxiv.org/abs/2402.11278v1). Searched citation records and Physics Commons. No proof of the one-third limit found. Search coverage is not exhaustive.
+
+* Derived the sparse restriction estimates using [matrix Bernstein](https://arxiv.org/abs/1004.4389v7). Isolated the exceptional triplet and checked two independent routes to the stretched counts. An initial commutator check failed for unequal spins. Factoring its discrepancy identified the missing term, now included in Section 6. Checked against exact Wigner overlaps.
+* Ran the README checks. The symbolic counts agree with the oscillator limits. The tridiagonal identities, small-deficit bounds and finite-shell comparisons passed. The three-particle multiplicities at total spin j were 1, 2, 2, 2 and 3 in the five tested shells. Ruff passed. Inspected section boundaries in the PDF and checked the draft against all 26 sections. [Selected checks](trace.jsonl).
